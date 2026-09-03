@@ -1,0 +1,47 @@
+# This file was created Sun Jul 26 17:50:54 2026
+# Created by:
+#                       :-) GROMACS - gmx rmsf, 2024.2 (-:
+# 
+# Executable:   /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4/bin/gmx
+# Data prefix:  /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4
+# Working dir:  /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/analysis_common/trimer2
+# Command line:
+#   gmx rmsf -s /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer2/outfile/step7_production.tpr -f /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer2/analysis/protein_centered.xtc -n /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer2/analysis/chain_index.ndx -res -o /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer2/analysis/rmsf_chA.xvg
+# gmx rmsf is part of G R O M A C S:
+#
+# GROningen Mixture of Alchemy and Childrens' Stories
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.3078
+    2   0.0997
+    3   0.1212
+    4   0.0737
+    5   0.0627
+    6   0.0817
+    7   0.0941
+    8   0.0578
+    9   0.0523
+   10   0.1534
+   11   0.0666
+   12   0.0552
+   13   0.1052
+   14   0.2290
+   15   0.0615
+   16   0.0575
+   17   0.1100
+   18   0.1046
+   19   0.0580
+   20   0.0839
+   21   0.0949
+   22   0.1396
+   23   0.0493
+   24   0.0879
+   25   0.1180
+   26   0.0544
+   27   0.0768
+   28   0.1570
+   29   0.1969
+   30   0.1872

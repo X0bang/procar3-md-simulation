@@ -1,0 +1,110 @@
+# This file was created Sun Jul 26 17:55:11 2026
+# Created by:
+#                       :-) GROMACS - gmx rmsf, 2024.2 (-:
+# 
+# Executable:   /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4/bin/gmx
+# Data prefix:  /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4
+# Working dir:  /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/analysis_common/trimer4
+# Command line:
+#   gmx rmsf -s /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer4/outfile/step7_production.tpr -f /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer4/analysis/protein_centered.xtc -n /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer4/infile/index.ndx -res -o /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer4/analysis/rmsf_total.xvg
+# gmx rmsf is part of G R O M A C S:
+#
+# GROningen Mixture of Alchemy and Childrens' Stories
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.3109
+    2   0.2556
+    3   0.2104
+    4   0.1957
+    5   0.1836
+    6   0.2087
+    7   0.1674
+    8   0.1508
+    9   0.1929
+   10   0.1828
+   11   0.1544
+   12   0.1462
+   13   0.1441
+   14   0.1913
+   15   0.1587
+   16   0.1847
+   17   0.1721
+   18   0.2360
+   19   0.1777
+   20   0.1809
+   21   0.2136
+   22   0.2162
+   23   0.2355
+   24   0.2288
+   25   0.2628
+   26   0.2657
+   27   0.2911
+   28   0.2835
+   29   0.3038
+   30   0.3304
+   31   0.4092
+    1   0.2790
+    2   0.2202
+    3   0.2451
+    4   0.2756
+    5   0.1829
+    6   0.2426
+    7   0.2149
+    8   0.1865
+    9   0.1758
+   10   0.2028
+   11   0.1780
+   12   0.1409
+   13   0.1478
+   14   0.1981
+   15   0.1420
+   16   0.1780
+   17   0.1914
+   18   0.1870
+   19   0.1499
+   20   0.1704
+   21   0.1999
+   22   0.1773
+   23   0.2054
+   24   0.2105
+   25   0.2092
+   26   0.2288
+   27   0.2569
+   28   0.2345
+   29   0.2740
+   30   0.3511
+   31   0.4323
+    1   0.3701
+    2   0.2617
+    3   0.2548
+    4   0.3188
+    5   0.2421
+    6   0.2463
+    7   0.1933
+    8   0.2134
+    9   0.1844
+   10   0.1630
+   11   0.1626
+   12   0.1694
+   13   0.1219
+   14   0.1398
+   15   0.1494
+   16   0.1978
+   17   0.1254
+   18   0.2008
+   19   0.1686
+   20   0.1610
+   21   0.1531
+   22   0.1794
+   23   0.2090
+   24   0.1726
+   25   0.1710
+   26   0.2119
+   27   0.2288
+   28   0.1937
+   29   0.2768
+   30   0.3228
+   31   0.2760

@@ -1,0 +1,5 @@
+system,last_rmsd_nm,last_rg_nm,mean_buried_sasa_nm2,mean_helix_angle_deg,dgapp_full_kcal_mol,dgapp_optimal_kcal_mol,n_polar_residues,polar_vs_interface_angle_deg,dimer_iptm,trimer_iptm
+T1,0.335,1.418,26.33,44.0,-3.277,-3.531,3,11.9,0.198,0.138
+T2,0.188,1.432,35.77,20.5,-2.103,-2.490,7,164.7,0.208,0.693
+T3,0.199,1.482,23.96,50.8,-5.006,-5.729,5,82.4,0.344,0.379
+T4,0.480,1.593,19.05,58.6,-5.867,-6.495,4,34.2,0.325,0.411

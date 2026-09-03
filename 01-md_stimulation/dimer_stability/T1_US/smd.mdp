@@ -1,0 +1,56 @@
+integrator              = md
+dt                      = 0.002
+nsteps                  = 4000000    ;; 8 ns SMD
+nstxout-compressed      = 5000       ;; 10 ps/frame
+nstxout                 = 0
+nstvout                 = 0
+nstfout                 = 0
+nstcalcenergy           = 100
+nstenergy               = 1000
+nstlog                  = 1000
+;
+cutoff-scheme           = Verlet
+nstlist                 = 20
+rlist                   = 1.2
+vdwtype                 = Cut-off
+vdw-modifier            = Force-switch
+rvdw_switch             = 1.0
+rvdw                    = 1.2
+coulombtype             = PME
+rcoulomb                = 1.2
+;
+tcoupl                  = v-rescale
+tc_grps                 = SOLU MEMB SOLV
+tau_t                   = 1.0 1.0 1.0
+ref_t                   = 310.15 310.15 310.15
+;
+pcoupl                  = C-rescale
+pcoupltype              = semiisotropic
+tau_p                   = 5.0
+compressibility         = 4.5e-5  4.5e-5
+ref_p                   = 1.0     1.0
+;
+constraints             = h-bonds
+constraint_algorithm    = LINCS
+continuation            = yes
+;
+nstcomm                 = 100
+comm_mode               = linear
+comm_grps               = SOLU_MEMB SOLV
+
+
+; ---- Pull code: SMD 把 chA 核心沿膜面内拉离 BC 核心 ----
+pull                    = yes
+pull-ngroups            = 2
+pull-ncoords            = 1
+pull-group1-name        = chBc
+pull-group2-name        = chAc
+pull-coord1-type        = umbrella
+pull-coord1-geometry    = distance
+pull-coord1-groups      = 1 2
+pull-coord1-dim         = Y Y N        ; 只算 xy(膜面内),排除法向 z
+pull-coord1-start       = yes
+pull-coord1-rate        = 0.0005       ; nm/ps -> 8 ns 拉 ~4 nm
+pull-coord1-k           = 1000         ; kJ/mol/nm^2
+pull-nstxout            = 500
+pull-nstfout            = 500

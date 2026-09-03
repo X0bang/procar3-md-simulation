@@ -1,0 +1,106 @@
+<!--
+proCAR3 动图在个人主页里的嵌入代码 / Homepage embed snippet
+设计依据见 procar3-plan.md §7(构图) 与 §10(文字标注策略)。
+
+三个显示档位的行为(与方案完全对应):
+  静止 96x72    -> 只显示封面静帧,不播放,零文字
+  悬停 208x156  -> 播放 4:3 版,底部一行 <=4 词标题
+  窄屏 <=600px  -> 播放 16:9 版,左侧两行文字
+
+要点:
+  * 文字全部是 HTML,不烧进视频帧 —— 96px 下文字不可读,烧进去只会变噪点;
+    HTML 文字还能被搜索引擎和读屏软件读取,改字不用重渲。
+  * 尊重 prefers-reduced-motion:开启时只显示封面静帧。
+  * preload="none":列表里十几张卡不会一起下载视频。
+-->
+
+<figure class="procar-card">
+  <video class="procar-card__video"
+         muted loop playsinline preload="none"
+         poster="renders/T1_4x3/poster.jpg"
+         aria-label="Designed transmembrane trimer, molecular dynamics animation">
+    <!-- 窄屏优先用 16:9,桌面用 4:3;两套是各自渲染的,不是同一段拉伸 -->
+    <source media="(max-width: 600px)" src="renders/T1_16x9/procar3_16x9.webm" type="video/webm">
+    <source media="(max-width: 600px)" src="renders/T1_16x9/procar3_16x9.mp4"  type="video/mp4">
+    <source src="renders/T1_4x3/procar3_4x3.webm" type="video/webm">
+    <source src="renders/T1_4x3/procar3_4x3.mp4"  type="video/mp4">
+  </video>
+
+  <figcaption class="procar-card__caption">
+    <span class="procar-card__title">Designed transmembrane trimer</span>
+    <span class="procar-card__sub">500 ns all-atom MD · C3 symmetry</span>
+  </figcaption>
+</figure>
+
+<style>
+.procar-card {
+  position: relative;
+  margin: 0;
+  width: 96px;            /* 静止态 */
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 6px;
+  transition: width .18s ease;
+}
+.procar-card__video {
+  width: 100%; height: 100%;
+  object-fit: cover;      /* 只在极端情况下裁切;主体已在中央 4:3 安全区内 */
+  display: block;
+}
+
+/* 悬停 / 展开:放大到 208x156,标题出现 */
+.procar-card:hover,
+.procar-card:focus-within { width: 208px; }
+
+.procar-card__caption {
+  position: absolute; inset: auto 0 0 0;
+  padding: 14px 8px 6px;
+  display: none;
+  background: linear-gradient(to top, rgba(10,17,24,.72), transparent);
+  color: #fff; font-size: 11px; line-height: 1.25;
+}
+.procar-card:hover .procar-card__caption,
+.procar-card:focus-within .procar-card__caption { display: block; }
+.procar-card__sub { display: none; }   /* 副行只在窄屏档位出现 */
+
+/* 窄屏:卡片满宽 16:9,左侧留白区放两行文字 */
+@media (max-width: 600px) {
+  .procar-card { width: 100%; aspect-ratio: 16 / 9; }
+  .procar-card__caption {
+    inset: 0 auto 0 0;      /* 留白在左侧:实渲中主体落在横向约 61% */
+    width: 42%;
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 0 12px;
+    background: none; color: #26333F; font-size: 13px;
+  }
+  .procar-card__title { font-weight: 600; }
+  .procar-card__sub { display: block; margin-top: 4px; opacity: .75; font-size: 11px; }
+}
+
+/* 无障碍:用户要求减少动效时,只留封面静帧 */
+@media (prefers-reduced-motion: reduce) {
+  .procar-card__video { animation: none; }
+}
+</style>
+
+<script>
+// 只在悬停 / 进入视口时播放;列表里十几张卡同时播既费带宽也视觉嘈杂。
+(function () {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.procar-card').forEach(card => {
+    const v = card.querySelector('.procar-card__video');
+    if (reduce) return;                         // 只显示 poster
+    const play  = () => { v.play().catch(() => {}); };
+    const pause = () => { v.pause(); };
+    card.addEventListener('mouseenter', play);
+    card.addEventListener('mouseleave', pause);
+    card.addEventListener('focusin',  play);
+    card.addEventListener('focusout', pause);
+    // 窄屏没有 hover:进入视口就播
+    if (window.matchMedia('(max-width: 600px)').matches && 'IntersectionObserver' in window) {
+      new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? play() : pause()),
+                               {threshold: .35}).observe(card);
+    }
+  });
+})();
+</script>

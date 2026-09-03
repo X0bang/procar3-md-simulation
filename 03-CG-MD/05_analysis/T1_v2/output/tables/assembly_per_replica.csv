@@ -1,0 +1,4 @@
+replica,final_state,dimer_fpt_ns,trimer_fpt_ns,frac_dimer,frac_trimer,sim_length_ns
+rep01,dimer,0.0,,1.0,0.0,5000.0
+rep02,dimer,0.0,,1.0,0.0,5000.0
+rep03,trimer,0.0,3506.4,1.0,0.299,5000.0

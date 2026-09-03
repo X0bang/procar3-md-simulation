@@ -1,0 +1,2 @@
+variant,n_assembled_reps,n_designed,n_cg_interface,recovery,precision,jaccard
+T1,3,15,9,0.533,0.889,0.5

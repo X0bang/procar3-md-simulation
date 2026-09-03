@@ -1,0 +1,20 @@
+#include "../../../00_forcefield/martini_v3.0.0.itp"
+#include "../../../00_forcefield/martini_v3.0.0_phospholipids_v1.itp"
+#include "../../../00_forcefield/martini_v3.0.0_solvents_v1.itp"
+#include "../../../00_forcefield/martini_v3.0.0_ions_v1.itp"
+#include "PROA_0.itp"
+
+[ system ]
+proCAR T3 rep02 CG self-assembly
+
+[ molecules ]
+PROA_0    3
+POPC           291
+POPE           246
+POPS           103
+POPC           293
+POPE           247
+POPS           104
+W           21005
+NA               598
+CL               397

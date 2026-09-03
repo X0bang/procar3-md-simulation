@@ -1,0 +1,48 @@
+# This file was created Sun Jul 26 17:55:15 2026
+# Created by:
+#                       :-) GROMACS - gmx rmsf, 2024.2 (-:
+# 
+# Executable:   /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4/bin/gmx
+# Data prefix:  /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4
+# Working dir:  /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/analysis_common/trimer4
+# Command line:
+#   gmx rmsf -s /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer4/outfile/step7_production.tpr -f /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer4/analysis/protein_centered.xtc -n /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer4/analysis/chain_index.ndx -res -o /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer4/analysis/rmsf_chC.xvg
+# gmx rmsf is part of G R O M A C S:
+#
+# Gyas ROwers Mature At Cryogenic Speed
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.2345
+    2   0.1716
+    3   0.1245
+    4   0.1498
+    5   0.1013
+    6   0.1725
+    7   0.0842
+    8   0.0980
+    9   0.1430
+   10   0.1296
+   11   0.0924
+   12   0.0825
+   13   0.0776
+   14   0.1256
+   15   0.0887
+   16   0.1293
+   17   0.0968
+   18   0.1662
+   19   0.0925
+   20   0.0893
+   21   0.1200
+   22   0.1209
+   23   0.1284
+   24   0.0958
+   25   0.0974
+   26   0.1256
+   27   0.1275
+   28   0.1081
+   29   0.1751
+   30   0.1767
+   31   0.2061

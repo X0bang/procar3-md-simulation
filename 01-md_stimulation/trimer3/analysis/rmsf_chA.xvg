@@ -1,0 +1,47 @@
+# This file was created Sun Jul 26 17:53:00 2026
+# Created by:
+#                       :-) GROMACS - gmx rmsf, 2024.2 (-:
+# 
+# Executable:   /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4/bin/gmx
+# Data prefix:  /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4
+# Working dir:  /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/analysis_common/trimer3
+# Command line:
+#   gmx rmsf -s /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer3/outfile/step7_production.tpr -f /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer3/analysis/protein_centered.xtc -n /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer3/analysis/chain_index.ndx -res -o /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer3/analysis/rmsf_chA.xvg
+# gmx rmsf is part of G R O M A C S:
+#
+# Giant Rising Ordinary Mutants for A Clerical Setup
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.2144
+    2   0.1585
+    3   0.1143
+    4   0.1331
+    5   0.1265
+    6   0.1189
+    7   0.0877
+    8   0.1278
+    9   0.0722
+   10   0.1146
+   11   0.1335
+   12   0.0855
+   13   0.1142
+   14   0.1177
+   15   0.0893
+   16   0.1138
+   17   0.0770
+   18   0.0651
+   19   0.0756
+   20   0.1022
+   21   0.0475
+   22   0.0686
+   23   0.0542
+   24   0.0554
+   25   0.0743
+   26   0.0678
+   27   0.1046
+   28   0.1711
+   29   0.1972
+   30   0.2632

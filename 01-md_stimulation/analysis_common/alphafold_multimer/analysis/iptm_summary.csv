@@ -1,0 +1,13 @@
+system,state,best_model,ptm,iptm,ranking_confidence,n_models
+T1,monomer,result_model_3_ptm_pred_0.pkl,0.4314,,92.786,5
+T1,dimer,result_model_2_multimer_v3_pred_0.pkl,0.4443,0.1981,0.2473,5
+T1,trimer,result_model_5_multimer_v3_pred_0.pkl,0.3524,0.1382,0.181,5
+T2,monomer,result_model_4_ptm_pred_0.pkl,0.4874,,93.0624,5
+T2,dimer,result_model_2_multimer_v3_pred_0.pkl,0.4495,0.2076,0.2559,5
+T2,trimer,result_model_4_multimer_v3_pred_0.pkl,0.7478,0.6934,0.7043,5
+T3,monomer,result_model_4_ptm_pred_0.pkl,0.5191,,96.0882,5
+T3,dimer,result_model_4_multimer_v3_pred_0.pkl,0.5475,0.3439,0.3846,5
+T3,trimer,result_model_4_multimer_v3_pred_0.pkl,0.5249,0.3786,0.4078,5
+T4,monomer,result_model_5_ptm_pred_0.pkl,0.542,,96.649,5
+T4,dimer,result_model_2_multimer_v3_pred_0.pkl,0.5185,0.3248,0.3635,5
+T4,trimer,result_model_2_multimer_v3_pred_0.pkl,0.5349,0.4107,0.4355,5

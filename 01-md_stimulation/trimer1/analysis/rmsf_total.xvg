@@ -1,0 +1,104 @@
+# This file was created Sun Jul 26 17:48:48 2026
+# Created by:
+#                       :-) GROMACS - gmx rmsf, 2024.2 (-:
+# 
+# Executable:   /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4/bin/gmx
+# Data prefix:  /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4
+# Working dir:  /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/analysis_common/trimer1
+# Command line:
+#   gmx rmsf -s /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer1/outfile/step7_production.tpr -f /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer1/analysis/protein_centered.xtc -n /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer1/infile/index.ndx -res -o /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer1/analysis/rmsf_total.xvg
+# gmx rmsf is part of G R O M A C S:
+#
+# Gromacs Runs On Most of All Computer Systems
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.4346
+    2   0.1947
+    3   0.2273
+    4   0.1713
+    5   0.1494
+    6   0.1476
+    7   0.1315
+    8   0.1282
+    9   0.0904
+   10   0.0647
+   11   0.1081
+   12   0.1122
+   13   0.0524
+   14   0.0565
+   15   0.1313
+   16   0.1703
+   17   0.0527
+   18   0.0673
+   19   0.1132
+   20   0.0730
+   21   0.0663
+   22   0.1692
+   23   0.1334
+   24   0.1229
+   25   0.1098
+   26   0.1691
+   27   0.2203
+   28   0.3186
+   29   0.3281
+    1   0.1358
+    2   0.1163
+    3   0.1265
+    4   0.1336
+    5   0.1255
+    6   0.1439
+    7   0.1312
+    8   0.1306
+    9   0.0987
+   10   0.0654
+   11   0.0797
+   12   0.1203
+   13   0.0598
+   14   0.0697
+   15   0.1032
+   16   0.1767
+   17   0.0729
+   18   0.0912
+   19   0.1171
+   20   0.0890
+   21   0.0869
+   22   0.1699
+   23   0.1483
+   24   0.1469
+   25   0.1130
+   26   0.1764
+   27   0.2564
+   28   0.2695
+   29   0.3135
+    1   0.3413
+    2   0.1873
+    3   0.1544
+    4   0.1576
+    5   0.1680
+    6   0.2020
+    7   0.1202
+    8   0.1297
+    9   0.1041
+   10   0.0883
+   11   0.1098
+   12   0.1331
+   13   0.0698
+   14   0.0706
+   15   0.0959
+   16   0.1747
+   17   0.0742
+   18   0.0804
+   19   0.1002
+   20   0.0946
+   21   0.0964
+   22   0.1392
+   23   0.1354
+   24   0.1552
+   25   0.1250
+   26   0.1535
+   27   0.2031
+   28   0.2536
+   29   0.2642

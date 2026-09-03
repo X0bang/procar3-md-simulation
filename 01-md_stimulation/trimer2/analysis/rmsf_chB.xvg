@@ -1,0 +1,47 @@
+# This file was created Sun Jul 26 17:50:55 2026
+# Created by:
+#                       :-) GROMACS - gmx rmsf, 2024.2 (-:
+# 
+# Executable:   /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4/bin/gmx
+# Data prefix:  /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4
+# Working dir:  /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/analysis_common/trimer2
+# Command line:
+#   gmx rmsf -s /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer2/outfile/step7_production.tpr -f /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer2/analysis/protein_centered.xtc -n /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer2/analysis/chain_index.ndx -res -o /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer2/analysis/rmsf_chB.xvg
+# gmx rmsf is part of G R O M A C S:
+#
+# Gromacs Runs One Microsecond At Cannonball Speeds
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.2406
+    2   0.0887
+    3   0.1085
+    4   0.0726
+    5   0.0541
+    6   0.0809
+    7   0.0846
+    8   0.0640
+    9   0.0477
+   10   0.1707
+   11   0.0663
+   12   0.0519
+   13   0.1080
+   14   0.2119
+   15   0.0601
+   16   0.0530
+   17   0.1099
+   18   0.0926
+   19   0.0538
+   20   0.0842
+   21   0.0878
+   22   0.1402
+   23   0.0461
+   24   0.0897
+   25   0.0988
+   26   0.0521
+   27   0.0684
+   28   0.1492
+   29   0.1602
+   30   0.1877

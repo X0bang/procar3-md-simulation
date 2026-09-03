@@ -1,0 +1,6 @@
+metric,value
+mean_late_occupancy_all_residues,0.864
+n_lost_contacts,0
+n_total_tracked_rows,33
+
+chain,resid,early_occupancy,late_occupancy

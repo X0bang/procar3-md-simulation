@@ -1,0 +1,9 @@
+
+#include "martini.itp"
+#include "PROA_0.itp"
+
+[ system ]
+Title of the system
+
+[ molecules ]
+PROA_0    1

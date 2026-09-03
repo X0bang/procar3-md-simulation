@@ -1,0 +1,47 @@
+# This file was created Sun Jul 26 17:53:03 2026
+# Created by:
+#                       :-) GROMACS - gmx rmsf, 2024.2 (-:
+# 
+# Executable:   /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4/bin/gmx
+# Data prefix:  /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4
+# Working dir:  /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/analysis_common/trimer3
+# Command line:
+#   gmx rmsf -s /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer3/outfile/step7_production.tpr -f /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer3/analysis/protein_centered.xtc -n /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer3/analysis/chain_index.ndx -res -o /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer3/analysis/rmsf_chC.xvg
+# gmx rmsf is part of G R O M A C S:
+#
+# Gallium Rubidium Oxygen Manganese Argon Carbon Silicon
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.2093
+    2   0.1565
+    3   0.1066
+    4   0.1267
+    5   0.1238
+    6   0.1193
+    7   0.0687
+    8   0.1206
+    9   0.0656
+   10   0.1065
+   11   0.1129
+   12   0.0861
+   13   0.0922
+   14   0.1123
+   15   0.0824
+   16   0.1133
+   17   0.0987
+   18   0.0593
+   19   0.0715
+   20   0.0953
+   21   0.0444
+   22   0.0657
+   23   0.0533
+   24   0.0527
+   25   0.0667
+   26   0.0706
+   27   0.0917
+   28   0.1879
+   29   0.1320
+   30   0.2358

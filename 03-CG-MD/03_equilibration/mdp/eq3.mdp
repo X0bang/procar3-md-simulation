@@ -1,0 +1,48 @@
+; MARTINI 3 equilibration stage 3 — production timestep 10 fs, c-rescale, restraints RELEASED.
+; 10 fs is this construct's stable production step: >=15 fs blows up on the backbone constraints
+; regardless of barostat/restraints/elastic-network/SS/side-chain-fc (all tested exhaustively). The
+; softened side-chain bonds (fix_stiff_bonds.py) give 10 fs a wide safety margin for a 20 us run.
+; Long (1 ns) here to certify stability before production.
+integrator               = md
+dt                       = 0.010
+nsteps                   = 100000       ; 1 ns
+nstlog                   = 1000
+nstenergy                = 1000
+nstxout-compressed       = 5000
+compressed-x-precision   = 100
+continuation             = yes
+
+; --- constraints: stiffer LINCS for the larger step ---
+constraints              = none
+lincs-order              = 8
+lincs-iter               = 2
+lincs-warnangle          = 90
+
+; --- MARTINI 3 nonbonded ---
+cutoff-scheme            = Verlet
+nstlist                  = 20
+pbc                      = xyz
+verlet-buffer-tolerance  = 0.005
+coulombtype              = reaction-field
+rcoulomb                 = 1.1
+epsilon_r                = 15
+epsilon_rf               = 0
+vdw-type                 = cutoff
+vdw-modifier             = potential-shift-verlet
+rvdw                     = 1.1
+
+; --- temperature (match atomistic 310.15 K), three baths ---
+tcoupl                   = v-rescale
+tc-grps                  = SOLU MEMBRANE SOLVENT
+tau-t                    = 1.0 1.0 1.0
+ref-t                    = 310.15 310.15 310.15
+
+; --- semiisotropic pressure, c-rescale (production barostat, matches atomistic) ---
+pcoupl                   = c-rescale
+pcoupltype               = semiisotropic
+tau-p                    = 12.0
+compressibility          = 3e-4 3e-4
+ref-p                    = 1.0 1.0
+refcoord-scaling         = com
+
+gen-vel                  = no

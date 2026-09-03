@@ -1,0 +1,46 @@
+# This file was created Sun Jul 26 17:48:50 2026
+# Created by:
+#                       :-) GROMACS - gmx rmsf, 2024.2 (-:
+# 
+# Executable:   /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4/bin/gmx
+# Data prefix:  /stornext/System/data/software/rhel/9/base/structbio/gromacs/2024.2_CUDA12.4
+# Working dir:  /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/analysis_common/trimer1
+# Command line:
+#   gmx rmsf -s /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer1/outfile/step7_production.tpr -f /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer1/analysis/protein_centered.xtc -n /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer1/analysis/chain_index.ndx -res -o /vast/projects/callab_procar_boyue/proCAR3_v1/01-md_stimulation/trimer1/analysis/rmsf_chB.xvg
+# gmx rmsf is part of G R O M A C S:
+#
+# Great Red Owns Many ACres of Sand 
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+    1   0.1102
+    2   0.0842
+    3   0.1059
+    4   0.1177
+    5   0.1018
+    6   0.1456
+    7   0.1210
+    8   0.1196
+    9   0.0917
+   10   0.0563
+   11   0.0704
+   12   0.1189
+   13   0.0642
+   14   0.0635
+   15   0.1019
+   16   0.1773
+   17   0.0783
+   18   0.0791
+   19   0.1021
+   20   0.0859
+   21   0.0755
+   22   0.1362
+   23   0.1211
+   24   0.1171
+   25   0.0665
+   26   0.1252
+   27   0.2033
+   28   0.2151
+   29   0.2629

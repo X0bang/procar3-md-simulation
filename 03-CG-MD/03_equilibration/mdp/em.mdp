@@ -1,0 +1,20 @@
+; MARTINI 3 energy minimization — resolve insane packing overlaps before dynamics.
+; -DPOSRES: hold protein backbone. grompp needs -r <ref>.
+define                   = -DPOSRES
+integrator               = steep
+nsteps                   = 5000
+emtol                    = 100.0
+emstep                   = 0.01
+
+; --- MARTINI 3 nonbonded (reaction-field, epsilon_r=15) ---
+cutoff-scheme            = Verlet
+nstlist                  = 20
+pbc                      = xyz
+verlet-buffer-tolerance  = 0.005
+coulombtype              = reaction-field
+rcoulomb                 = 1.1
+epsilon_r                = 15
+epsilon_rf               = 0
+vdw-type                 = cutoff
+vdw-modifier             = potential-shift-verlet
+rvdw                     = 1.1

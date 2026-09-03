@@ -1,0 +1,39 @@
+; MARTINI 3 equilibration stage 2 — 10 fs, Berendsen barostat, protein restrained
+define                   = -DPOSRES
+integrator               = md
+dt                       = 0.010
+nsteps                   = 25000        ; 250 ps
+nstlog                   = 1000
+nstenergy                = 1000
+nstxout-compressed       = 5000
+compressed-x-precision   = 100
+continuation             = yes
+
+; --- MARTINI 3 nonbonded ---
+cutoff-scheme            = Verlet
+nstlist                  = 20
+pbc                      = xyz
+verlet-buffer-tolerance  = 0.005
+coulombtype              = reaction-field
+rcoulomb                 = 1.1
+epsilon_r                = 15
+epsilon_rf               = 0
+vdw-type                 = cutoff
+vdw-modifier             = potential-shift-verlet
+rvdw                     = 1.1
+
+; --- temperature (match atomistic 310.15 K), three baths ---
+tcoupl                   = v-rescale
+tc-grps                  = SOLU MEMBRANE SOLVENT
+tau-t                    = 1.0 1.0 1.0
+ref-t                    = 310.15 310.15 310.15
+
+; --- semiisotropic pressure, Berendsen ---
+pcoupl                   = berendsen
+pcoupltype               = semiisotropic
+tau-p                    = 4.0
+compressibility          = 3e-4 3e-4
+ref-p                    = 1.0 1.0
+refcoord-scaling         = com
+
+gen-vel                  = no
